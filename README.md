@@ -1,4 +1,4 @@
-![Version](https://img.shields.io/static/v1?label=aimless-summary-table-extraction&message=0.0&color=brightcolor)
+![Version](https://img.shields.io/static/v1?label=aimless-summary-table-extraction&message=0.2.0.0&color=brightcolor)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 # Extract summary table from aimless.log file
@@ -6,27 +6,26 @@
 ## What is this?
 
 A bash function that eases access to the summary statistics in the aimless.log file after processing with `autoxds` on the Structural Molecular Biology (SMB) server at the Stanford Synchrotron Radiation LightSource (SSRL).
-The script `autoxds` by Dr. Ana Gonzalez is only available at SSRL.
-The script wraps around the programs `XDS`, `pointless`, `aimless`, and `ctruncate` to ease the processing of diffraction images.
+The `autoxds` script by Dr. Ana wraps `XDS`, `pointless`, `aimless`, and `ctruncate` to simplify diffraction image processing.
 
-The bash function takes the diffraction image file stem and the run number as command line arguments.
+The bash function takes the diffraction image file stem and the run number as command-line arguments.
 The output files are assumed to be in a subfolder.
-The function summary() prints the summary table to the terminal and a file for further formatting.
+The function summary() prints the summary table to the terminal and to a file for further formatting.
 
 ## The problem
 
-The summary table in the aimless.log file from the scaling and merging of X-ray diffraction images provides an overview from which to decide whether to reprocess the diffraction images with a different high-resolution limit.
-Accessing this summary table is simple using the search facility in Vim.
-It is more laborious to use other text editors.
+The summary table in the aimless.log file from scaling and merging X-ray diffraction images provides an overview for deciding whether to reprocess the diffraction images with a different high-resolution limit.
+Accessing this summary table is simple using Vim's search facility.
+Using other text editors is more laborious.
 
 However, loading the file into Vim and entering the command takes time.
-I sought a faster approach using the command line when processing many datasets.
+I sought a faster command-line approach when processing many datasets.
 For example, when testing different resolution limits, the up arrow key can rerun the bash function.
 The command line dominates this kind of iterative work.
 
 ## The solution
 
-A bash function that is sourced on log in to a bash shell and thus always ready.
+A bash function sourced on login to a bash shell, so it's always ready.
 
 ## Installation
 
@@ -114,8 +113,9 @@ Looks like I need to reprocess with a dmin of 1.333 Angstroms to get a  Mn(I/sd)
 ## Update history
 
 |Version      | Changes                                                                                                                                                                         | Date                 |
-|:-----------|:------------------------------------------------------------------------------------------------------------------------------------------|:--------------------|
-| Version 0.1 |   Added badges, funding, and update table.  Initial commit.                                                                                                                | 2024 November 20  |
+|:-----------|:---------------------------------------------------------|:--------------------|
+| Version 0.1 |   Added badges, funding, and update table.  Initial commit.                                                                                              | 2024 November 20  |
+| Version 0.2 | Added support for additional command-line arguments to customize the summary filename and avoid overwriting it. | 2026 December 1|
 
 ## Sources of funding
 
