@@ -1,0 +1,25 @@
+ ###############################################################
+ ### CCP4: AIMLESS  (mock log file for tests)                ###
+ ###############################################################
+
+Text before the summary table that must not be extracted.
+
+<!--SUMMARY_BEGIN--> $TEXT:Result: $$ $$
+Summary data for        Project: XDSproject Crystal: XDScrystal Dataset: XDSdataset
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       32.87     32.87      1.36
+High resolution limit                       1.34      7.34      1.34
+
+Rmerge  (all I+ and I-)                    0.029     0.023     1.124
+Mean((I)/sd(I))                             24.2      66.0       1.7
+Mn(I) half-set correlation CC(1/2)         1.000     0.999     0.765
+Completeness                                99.7      99.4      97.9
+Multiplicity                                 9.9       7.7       9.0
+
+Average unit cell:    38.99   38.99  143.00   90.00   90.00  120.00
+Space group: H 3 2
+
+$$ <!--SUMMARY_END-->
+
+Text after the summary table that must not be extracted.
