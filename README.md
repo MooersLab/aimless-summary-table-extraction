@@ -24,12 +24,12 @@ The two `rename-dir` variants build the same labels into the name of the output 
 
 ## The problem
 
-The summary table in the aimless.log file from the scaling and merging of X-ray diffraction images provides an overview from which to decide whether to reprocess the diffraction images with a different high-resolution limit.
-Accessing this summary table is simple using the search facility in Vim.
-It is more laborious to use other text editors.
+The summary table in the aimless.log file from scaling and merging X-ray diffraction images provides an overview for deciding whether to reprocess the diffraction images with a different high-resolution limit.
+Accessing this summary table is simple using Vim's search facility.
+Using other text editors is more laborious.
 
 However, loading the file into Vim and entering the command takes time.
-I sought a faster approach using the command line when processing many datasets.
+I sought a faster command-line approach when processing many datasets.
 For example, when testing different resolution limits, the up arrow key can rerun the bash function.
 The command line dominates this kind of iterative work.
 
